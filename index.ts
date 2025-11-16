@@ -1,1 +1,2 @@
-console.log("Hello via Bun!");
+import { LodashFunction } from './src/nodes/LodashFunction.node';
+export { LodashFunction };
